@@ -1,0 +1,1 @@
+print('Niqat Scanner Running')
